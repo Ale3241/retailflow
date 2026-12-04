@@ -1,0 +1,39 @@
+/* Sidebar */
+.sidebar {
+    padding: 15px;
+    width: 220px;
+    flex-shrink: 0;
+    background-color: #020202;
+}
+
+main{
+    flex: 1;
+}
+
+nav > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.side_options > a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    height: 45px;
+    border-radius: 5px;
+}
+
+.sidebar, .side_options > a {
+    color: #ecdda2;
+}
+
+.side_options > a:hover {
+    background-color: #262626;
+    transition: .5s;
+}
