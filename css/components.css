@@ -21,12 +21,17 @@ nav > ul {
 }
 
 .side_options > a{
-    text-decoration: none;
     display: flex;
     align-items: center;
     padding-left: 10px;
     height: 45px;
     border-radius: 5px;
+    font-size: 17px;
+}
+
+a {
+    transition: .5s;
+    text-decoration: none;
 }
 
 .sidebar, .side_options > a {
@@ -34,6 +39,36 @@ nav > ul {
 }
 
 .side_options > a:hover {
-    background-color: #262626;
+    background-color: #333333;
+    color: #ababab;
     transition: .5s;
+}
+
+.selected_page > a {
+    background-color: #ecdda2;
+    color: #262626;
+}
+
+.selected_page > a:hover {
+    background-color: #ecdda2;
+    color: #000;
+}
+
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+tbody > tr:hover {
+    transition: .5s;
+    background-color: rgba(0, 0, 0, 0.1);
 }

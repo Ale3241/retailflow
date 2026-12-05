@@ -1,12 +1,100 @@
 .main-content {
     background-color: #F2EFE6;
     color: #262626;
-    padding: 15px;
+    padding: 16px;
 }
 
-.main-content > h3 {
+.main-content > h2 {
     margin: 0;
     color: #5e5e5e;
     font-weight: lighter;
     font-size: small;
+}
+
+/* STATS CARDS*/
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 10px;
+}
+
+/*CARDS BASIC DESIGN*/
+
+.stat_card, .recent_products {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    padding: 16px;
+}
+
+.stat_card {
+    font-weight: 400;
+}
+
+
+.icon_card {
+    width: 24px;
+    height: 24px;
+    stroke: #262626;   
+    opacity: 0.7;        
+    margin-bottom: 2px;
+}
+
+
+.stat_card > h3{
+    margin-top: 5px;
+    font-weight: 300;
+    font-size: 16px;
+    color: #5e5e5e;
+}
+
+.stat_card > p {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+
+/* RECENT PRODUCTS TABLE */
+
+.recent_products {
+    transition: .4s;
+    margin-top: 20px;
+}
+
+
+.table_header {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.view_all {
+    transition: .5s;
+    color: #5e5e5e;
+    font-weight: 200;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.view_all:hover {
+    transition: .5s;
+    color: #ffffff;
+    background-color: #5e5e5e;
+    font-weight: 200;
+}
+
+.in_stock {
+    color: #0d9900;
+}
+
+.low_stock {
+    color: #d28c00;
+}
+
+.out_of_sotck {
+    color: #ff3030;
 }
