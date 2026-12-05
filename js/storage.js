@@ -23,3 +23,25 @@ const products = [
         createdAt: "2026-12-05"
     }
 ];
+
+
+export function initializeStorage(){
+    const initialData = {
+        products,
+        categories
+    };
+
+    for(const [key, value] of Object.entries(initialData)){
+        if(localStorage.getItem(key) === null){
+            localStorage.setItem(key, JSON.stringify(value));
+        }
+    }
+}
+
+export function getProducts(){
+    return JSON.parse(localStorage.getItem("products")) ?? [];
+}
+
+export function getCategories(){
+    return JSON.parse(localStorage.getItem("categories")) ?? [];
+}
