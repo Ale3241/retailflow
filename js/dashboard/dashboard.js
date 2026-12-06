@@ -1,4 +1,5 @@
 import {getProducts, getCategories, initializeStorage} from '../storage.js';
+import { formatCurrency } from '../utils/formatters.js';
 
 initializeStorage();
 
@@ -17,8 +18,9 @@ function renderDashboardStats(){
     document.getElementById("total_products_card").textContent = totalProducts;
     document.getElementById("total_categories_card").textContent = totalCategories;
     document.getElementById("low_stock_card").textContent = lowStockProducts;
-    document.getElementById("inventory_value_card").textContent = inventoryValue;
+    document.getElementById("inventory_value_card").textContent = formatCurrency(inventoryValue);
 
 }
 
 renderDashboardStats();
+
