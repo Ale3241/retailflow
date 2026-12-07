@@ -2,6 +2,10 @@ const categories = [
     {
         id: 1,
         name: "Accessories"
+    },
+    {
+        id: 2,
+        name: "Electronics"
     }
 ];
 
@@ -21,6 +25,14 @@ const products = [
         price: 15.00,
         quantity: 4,
         createdAt: "2026-12-05"
+    },
+    {
+        id: 3,
+        name: "Monitor",
+        categoryId: 2,
+        price: 200.00,
+        quantity:  1,
+        createdAt: "2026-12-06"
     }
 ];
 

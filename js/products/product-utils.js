@@ -1,6 +1,6 @@
-const LOW_STOCK_THRESHOLD = 5;
+export const LOW_STOCK_THRESHOLD = 5;
 
-function getProductStatus(quantity){
+export function getProductStatus(quantity){
     if(quantity === 0){
         return "Out of stock";
     }
