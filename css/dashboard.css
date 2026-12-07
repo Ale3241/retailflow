@@ -4,6 +4,7 @@
     padding: 16px;
     margin-left: var(--sidebar-width);
     width: calc(100% - var(--sidebar-width));
+    height: 100vh;
 }
 
 .main-content > h2 {
