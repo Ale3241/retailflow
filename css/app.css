@@ -5,12 +5,28 @@
     --text-color: #262626;
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     background-color: var(--background-color);
     color: var(--text-color);
     display: flex;
     margin: 0;
-    height: 100vh;
+    min-height: 100vh;
     font-family: Arial, sans-serif;
-    box-sizing: border-box;
+}
+
+.main-content {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    padding: 16px;
+    margin-left: var(--sidebar-width);
+    min-width: 0;
+    width: calc(100% - var(--sidebar-width));
+    min-height: 100vh;
+    min-width: 0;
 }
