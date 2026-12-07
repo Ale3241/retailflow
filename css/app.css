@@ -1,8 +1,16 @@
-body{
+:root {
+    --sidebar-width: 220px;
+    --background-color: #F2EFE6;
+    --sidebar-color: #020202;
+    --text-color: #262626;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
     display: flex;
     margin: 0;
     height: 100vh;
     font-family: Arial, sans-serif;
+    box-sizing: border-box;
 }
-
-

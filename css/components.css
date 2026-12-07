@@ -1,13 +1,15 @@
 /* Sidebar */
 .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    background-color: var(--sidebar-color);
     padding: 15px;
-    width: 220px;
-    flex-shrink: 0;
-    background-color: #020202;
-}
-
-main{
-    flex: 1;
+    box-sizing: border-box;
+    overflow-y: auto;
+    z-index: 100;
 }
 
 nav > ul {
