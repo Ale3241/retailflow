@@ -1,90 +1,205 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="css/app.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/dashboard.css">
+
     <title>Dashboard | RetailFlow</title>
 </head>
 <body>
 
-    <aside class="sidebar">
-        <h1 class="app_name">RetailFlow</h1>
-        <nav>
+    <!-- MOBILE HEADER -->
+
+    <header class="mobile_header">
+        <button
+            id="menu_toggle"
+            class="menu_toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="sidebar"
+        >
+            <i data-lucide="menu"></i>
+        </button>
+
+        <img
+            src="assets/logos/logo-retail-flow.png"
+            alt="RetailFlow"
+            class="mobile_logo"
+        >
+    </header>
+
+
+    <!-- SIDEBAR -->
+
+    <aside id="sidebar" class="sidebar">
+
+        <span class="app_logo">
+            <img
+                src="assets/logos/logo-retail-flow.png"
+                alt="RetailFlow"
+                class="logo_retailflow"
+            >
+        </span>
+
+        <nav aria-label="Main navigation">
             <ul>
-                <li class="side_options selected_page"><a href="index.html">Dashboard</a></li>
-                <li class="side_options"><a href="pages/products.html">Products</a></li>
-                <li class="side_options"><a href="pages/inventory.html">Inventory</a></li>
-                <li class="side_options"><a href="pages/categories.html">Categories</a></li>
-                <li class="side_options"><a href="pages/profile.html">Profile</a></li>
-                <li class="side_options"><a href="pages/reports.html">Reports</a></li>
+                <li>
+                    <img
+                        src="assets/logos/icon-retail-flow.png"
+                        alt="RetailFlow"
+                        class="tablet_logo"
+                    >
+                </li>
+
+                <li class="side_options selected_page">
+                    <a
+                        href="index.html"
+                        aria-label="Dashboard"
+                        aria-current="page"
+                    >
+                        <i data-lucide="home"></i>
+                        <span class="nav_label">Dashboard</span>
+                    </a>
+                </li>
+
+                <li class="side_options">
+                    <a href="pages/products.html" aria-label="Products">
+                        <i data-lucide="package"></i>
+                        <span class="nav_label">Products</span>
+                    </a>
+                </li>
+
+                <li class="side_options">
+                    <a href="pages/inventory.html" aria-label="Inventory">
+                        <i data-lucide="database"></i>
+                        <span class="nav_label">Inventory</span>
+                    </a>
+                </li>
+
+                <li class="side_options">
+                    <a href="pages/categories.html" aria-label="Categories">
+                        <i data-lucide="tag"></i>
+                        <span class="nav_label">Categories</span>
+                    </a>
+                </li>
+
+                <li class="side_options">
+                    <a href="pages/profile.html" aria-label="Profile">
+                        <i data-lucide="user"></i>
+                        <span class="nav_label">Profile</span>
+                    </a>
+                </li>
+
+                <li class="side_options">
+                    <a href="pages/reports.html" aria-label="Reports">
+                        <i data-lucide="bar-chart-3"></i>
+                        <span class="nav_label">Reports</span>
+                    </a>
+                </li>
             </ul>
         </nav>
 
     </aside>
 
+
+    <!-- MAIN CONTENT -->
+
     <main class="main-content">
+
         <h1>Dashboard</h1>
         <h2>Overview of your business performance</h2>
-        <section class="stats-container">
+
+
+        <!-- DASHBOARD STATISTICS -->
+
+        <section class="stats-container" aria-label="Inventory statistics">
+
             <article class="stat_card">
                 <i data-lucide="package" class="icon_card"></i>
                 <h3>Total products</h3>
                 <p id="total_products_card">0</p>
             </article>
+
             <article class="stat_card">
                 <i data-lucide="tags" class="icon_card"></i>
                 <h3>Total categories</h3>
                 <p id="total_categories_card">0</p>
             </article>
+
             <article class="stat_card">
                 <i data-lucide="alert-triangle" class="icon_card"></i>
                 <h3>Low-stock products</h3>
                 <p id="low_stock_card">0</p>
             </article>
+
             <article class="stat_card">
-                <i data-lucide="wallet"class="icon_card"></i>
+                <i data-lucide="wallet" class="icon_card"></i>
                 <h3>Inventory value</h3>
                 <p id="inventory_value_card">$0.00</p>
             </article>
+
         </section>
+
+
+        <!-- RECENT PRODUCTS -->
+
         <section class="recent_products">
+
             <header class="table_header">
-                <h2>Recent products</h2>
-                <a href="pages/products.html" class="view_all">View all</a>
+                <h2 id="recent_products_title">Recent products</h2>
+
+                <a href="pages/products.html" class="view_all">
+                    View all
+                </a>
             </header>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>Product</th>
-                        <th>Category</th>
-                        <th>Price</th>
-                        <th>Stock</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
-                <tbody id="recent_products_body">
-                    <!-- Recent products will be dynamically inserted here -->
-                </tbody>
-            </table>
+            <div
+                class="table-wrapper"
+                role="region"
+                aria-labelledby="recent_products_title"
+                tabindex="0"
+            >
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Product</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Price</th>
+                            <th scope="col">Stock</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recent_products_body">
+                        <!-- Recent products will be dynamically inserted here -->
+                    </tbody>
+                </table>
+            </div>
+
         </section>
 
     </main>
-    
-    <script type="module" src="js/storage.js" defer></script>
-    <script type="module" src="js/products/product-utils.js" defer></script>
-    <script type="module" src="js/app.js" defer></script>
-    <script type="module" src="js/dashboard/dashboard.js" defer></script>
-    <script type="module" src="js/utils/formatters.js" defer></script>
-    <script type="module" src="js/utils/create-table.js" defer></script>
-    <script type="module" src="js/utils/icons.js" defer></script>
+
+
+    <!-- LUCIDE ICONS -->
+
     <script src="https://unpkg.com/lucide@latest"></script>
+
     <script>
         lucide.createIcons();
     </script>
-    
+
+
+    <!-- APPLICATION SCRIPTS -->
+
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/dashboard/dashboard.js"></script>
+
 </body>
 </html>
