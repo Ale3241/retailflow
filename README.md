@@ -1,100 +1,89 @@
+
 # RetailFlow
 
-An inventory management system designed to help businesses monitor their products, stock levels, categories, and inventory value through a centralized dashboard.
+**A responsive inventory management system built with HTML, CSS, and Vanilla JavaScript.**
 
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](<https://img.shields.io/badge/Status-In%20Development-orange>)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
-![License](https://img.shields.io/badge/Dependencies-None-green)
+![Phase](<https://img.shields.io/badge/Phase%201-Dashboard%20Implemented-green>)
 
 ## About the Project
 
-RetailFlow is a personal portfolio project inspired by my previous experience as a Sales Agent and my interest in inventory management systems.
+RetailFlow is an inventory management system designed to help businesses monitor their products, categories, stock levels, and inventory value through a centralized dashboard.
 
-I decided to build this application to strengthen my software development skills while applying my professional experience to a real-world business scenario.
+I decided to build this project to improve my software development skills while applying knowledge from my previous experience as a sales agent.
 
-The application is currently built using HTML, CSS, and Vanilla JavaScript, with plans to integrate a REST API using FastAPI and PostgreSQL.
+The application currently uses LocalStorage for data persistence. Future development will include a REST API built with FastAPI and PostgreSQL.
+
+## Preview
+
+### Desktop
+
+![Desktop Dashboard](assets/screenshots/dashboard-desktop.png)
+
+### Tablet
+
+![Tablet Dashboard](assets/screenshots/dashboard-tablet.png)
+
+### Mobile
+
+![Mobile Dashboard](assets/screenshots/dashboard-mobile.png)
 
 ## Current Features
 
 ### Dashboard
 
-- Dynamic product and category counters.
+- Dynamic inventory statistics.
+- Total products and categories.
 - Automatic low-stock detection.
 - Total inventory value calculation.
 - Recent products sorted by creation date.
-- Dynamic product status indicators.
-- Automatic currency formatting.
-- Category lookup based on product relationships.
+- Product status indicators.
+- Dynamic empty-state handling.
+
+### Responsive Design
+
+- Adaptive dashboard grid using CSS Grid.
+- Responsive typography using CSS clamp().
+- Full desktop sidebar.
+- Compact tablet navigation.
+- Mobile hamburger menu.
+- Horizontally scrollable product tables.
+- Accessible navigation controls.
 
 ### Data Management
 
-- Data persistence using LocalStorage.
-- Automatic initialization with sample data.
-- Centralized stock threshold configuration.
-- Dynamic retrieval of products and categories.
-
-### User Interface
-
-- Fixed sidebar navigation.
-- Dashboard statistics cards.
-- Dynamically generated product table.
-- Color-coded inventory status.
-- Centralized CSS variables.
+- LocalStorage persistence.
+- Initial sample data.
+- Reusable data access functions.
+- Product and category relationships.
+- Centralized stock status logic.
 
 ## Technologies
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Application structure |
-| CSS3 | Styling and layout |
-| Vanilla JavaScript | Application logic and DOM manipulation |
-| LocalStorage | Client-side data persistence |
-| Git & GitHub | Version control |
-
-### Planned Backend Technologies
-
-- Python
-- FastAPI
-- PostgreSQL
-- SQLAlchemy
-- Docker
-- Pytest
+| Technology      | Purpose                        |
+| --------------- | ------------------------------ |
+| HTML5           | Application structure          |
+| CSS3            | Styling and responsive layouts |
+| JavaScript ES6+ | Application logic              |
+| LocalStorage    | Client-side data persistence   |
+| Lucide Icons    | User interface icons           |
+| Git and GitHub  | Version control                |
 
 ## Technical Concepts Applied
 
-Throughout the development of RetailFlow, I have implemented several programming concepts and best practices:
-
-- Modular JavaScript architecture using ES modules.
 - Separation of concerns.
-- DRY (Don't Repeat Yourself).
-- Reusable utility functions.
-- Array manipulation using `filter()`, `reduce()`, `sort()`, `slice()`, and `find()`.
-- Safe DOM manipulation using `createElement()` and `textContent`.
-- Defensive programming using optional chaining and nullish coalescing.
-- Currency formatting using the JavaScript Internationalization API.
+- Modular JavaScript architecture.
+- Reusable UI components.
+- DOM manipulation.
+- Event-driven programming.
+- CSS Grid and Flexbox.
 - CSS custom properties.
-
-## Inventory Status
-
-Product status is determined dynamically based on the available quantity.
-
-| Status | Condition |
-|---|---|
-| In stock | Quantity is greater than or equal to the stock threshold |
-| Low stock | Quantity is below the threshold but greater than zero |
-| Out of stock | Quantity is zero |
-
-The stock threshold is centralized, making it easier to maintain consistent inventory rules throughout the application.
+- Responsive web design.
+- Accessibility attributes.
+- Array methods such as map(), filter(), reduce(), find(), and sort().
 
 ## Getting Started
-
-### Prerequisites
-
-- A modern web browser.
-- Git.
-- A local development server, such as Live Server.
-
-### Installation
 
 Clone the repository:
 
@@ -108,45 +97,43 @@ Navigate to the project directory:
 cd retailflow
 ```
 
-Open the project using a local development server.
+Open the project using a local development server, such as the Live Server extension in Visual Studio Code.
 
-No external dependencies are currently required.
+No package installation is currently required. An internet connection is needed to load Lucide Icons from its CDN.
 
 ## Development Roadmap
 
 ### Phase 1 — Dashboard
 
-- [x] Dashboard layout
-- [x] LocalStorage integration
-- [x] Dynamic statistics
-- [x] Inventory value calculation
-- [x] Low-stock detection
-- [x] Recent products table
-- [x] Dynamic stock status
-- [x] Fixed sidebar navigation
-- [ ] Empty inventory state
-- [ ] Responsive design
+- [X] Dashboard statistics
+- [X] Recent products table
+- [X] LocalStorage integration
+- [X] Reusable JavaScript utilities
+- [X] Empty-state handling
+- [X] Responsive dashboard
+- [X] Responsive navigation
+- [X] Responsive product table
 
-### Phase 2 — Product Management
+### Phase 2 — Products Management
 
 - [ ] Create products
-- [ ] Edit products
+- [ ] View products
+- [ ] Update products
 - [ ] Delete products
-- [ ] Product validation
+- [ ] Form validation
 - [ ] Search and filtering
 - [ ] Pagination
 
-### Phase 3 — Category Management
+### Phase 3 — Categories Management
 
-- [ ] Create categories
-- [ ] Edit categories
-- [ ] Delete categories
+- [ ] Category CRUD operations
 - [ ] Product-category relationships
+- [ ] Category management interface
 
 ### Phase 4 — Inventory Management
 
-- [ ] Stock adjustments
-- [ ] Inventory movement history
+- [ ] Stock movements
+- [ ] Inventory history
 - [ ] Low-stock alerts
 - [ ] Inventory reports
 
@@ -156,24 +143,20 @@ No external dependencies are currently required.
 - [ ] PostgreSQL database
 - [ ] SQLAlchemy ORM
 - [ ] Authentication and authorization
-- [ ] Automated testing
-- [ ] Docker integration
-- [ ] Deployment
-
-## Learning Objectives
-
-The main objective of this project is to develop a complete inventory management system while improving my skills in frontend development, backend development, database design, software architecture, and problem-solving.
-
-RetailFlow will gradually evolve from a client-side application into a full-stack system.
+- [ ] Automated testing with Pytest
+- [ ] Docker containerization
+- [ ] Application deployment
 
 ## Project Status
 
-RetailFlow is currently under active development. New features and improvements will be added progressively.
+RetailFlow is currently under active development as a personal portfolio project.
+
+The initial dashboard implementation is complete, and the next development phase will focus on product management and CRUD operations.
 
 ## Author
 
 **Solin Alexander Mordan**
 
-Software Development Student
+Software Development Student | Aspiring Backend Developer
 
-GitHub: [Ale3241](https://github.com/Ale3241)
+[GitHub](https://github.com/Ale3241)
