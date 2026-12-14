@@ -1,3 +1,6 @@
+import { renderSidebar } from "./components/sidebar.js";
+renderSidebar("dashboard");
+
 /* Sidebar */
 function initializeSidebar() {
     const sidebar = document.getElementById("sidebar");
