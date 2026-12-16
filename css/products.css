@@ -1,19 +1,18 @@
-.page_header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 24px;
+/* TABLE HEADER */
+
+.products_table > .table_header {
+    flex-wrap: wrap;
 }
 
-.page_heading > h1 {
-    margin: 20px 0 20px 0;
-    font-size: clamp(24px, 3vw, 32px);
-}
+/* MOBILE */
 
-.page_heading > p {
-    margin: 0;
-    color: var(--text-color);
-    font-weight: lighter;
-    font-size: clamp(12px, 1.5vw, 14px);
+@media (max-width: 768px) {
+    .products_table .search_container {
+        flex-basis: 100%;
+    }
+
+    .products_table .filter_selector {
+        flex: 1 1 0;
+        min-width: 0;
+    }
 }

@@ -1,0 +1,28 @@
+.pagination_footer,
+.pagination_controls {
+  display: flex;
+  align-items: center;
+}
+
+.pagination_footer {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pagination_controls {
+  gap: 2px;
+}
+
+.pagination_info {
+  color: var(--color-light-grey);
+}
+
+.pagination_button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

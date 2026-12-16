@@ -52,7 +52,7 @@
 
             <button type="button" id="add_product_button" class="primary_button">
                 <i data-lucide="plus" aria-hidden="true"></i>
-                Add Product
+                <span>Add Product</span>
             </button>
         </header>
 
@@ -74,12 +74,12 @@
                     >
                 </div>
                 
-                <select id="category_selector" aria-label="Filter by category">
+                <select class="filter_selector" id="category_selector" aria-label="Filter by category">
                     <option value="all">All Categories</option>
                     <!-- Other Categories -->
                 </select>
 
-                <select id="status_selector" aria-label="Filter by status">
+                <select class="filter_selector" id="status_selector" aria-label="Filter by status">
                     <option value="all">All Statuses</option>
                     <option value="in_stock">In stock</option>
                     <option value="low_stock">Low stock</option>
@@ -112,13 +112,39 @@
                 </table>
             </div>
 
-            <footer class="pagination-footer">
-                <p id="product-count" class="pagination-info" aria-live="polite">Showing 0 products</p>
+            <footer class="pagination_footer">
+                <p
+                    id="product_count"
+                    class="pagination_info"
+                    aria-live="polite"
+                >
+                    Showing 0 products
+                </p>
 
-                <nav class="pagination-controls" aria-label="Pagination">
-                    <button type="button" id="prev-page" class="pagination-btn">Previous</button>
-                    <div id="page-numbers" class="page-numbers"></div>
-                    <button type="button" id="next-page" class="pagination-btn">Next</button>
+                <nav class="pagination_controls" aria-label="Pagination">
+                    <button
+                        type="button"
+                        id="prev_page"
+                        class="pagination_button"
+                        aria-label="Previous page"
+                        disabled
+                    >
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+
+                    <div id="page_numbers" class="page_numbers">
+                        <button class="pagination_button">1</button>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="next_page"
+                        class="pagination_button"
+                        aria-label="Next page"
+                        disabled
+                    >
+                        <i data-lucide="chevron-right"></i>
+                    </button>
                 </nav>
             </footer>
 

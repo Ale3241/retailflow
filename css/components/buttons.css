@@ -25,3 +25,10 @@
     background-color: var(--text-light-color);
     color: var(--sidebar-color);
 }
+
+
+@media (max-width: 768px){
+    .primary_button > span {
+        display: none;
+    }
+}
