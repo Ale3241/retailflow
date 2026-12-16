@@ -118,33 +118,37 @@
 
     <main class="main-content">
 
-        <h1>Dashboard</h1>
-        <h2>Overview of your business performance</h2>
+        <header class="page_header">
+            <div class="page_heading">
+                <h1>Dashboard</h1>
+                <p>Overview of your business performance</p>
+            </div>
+        </header>
 
 
         <!-- DASHBOARD STATISTICS -->
 
         <section class="stats-container" aria-label="Inventory statistics">
 
-            <article class="stat_card">
+            <article class="card stat_card">
                 <i data-lucide="package" class="icon_card"></i>
                 <h3>Total products</h3>
                 <p id="total_products_card">0</p>
             </article>
 
-            <article class="stat_card">
+            <article class="card stat_card">
                 <i data-lucide="tags" class="icon_card"></i>
                 <h3>Total categories</h3>
                 <p id="total_categories_card">0</p>
             </article>
 
-            <article class="stat_card">
+            <article class="card stat_card">
                 <i data-lucide="alert-triangle" class="icon_card"></i>
                 <h3>Low-stock products</h3>
                 <p id="low_stock_card">0</p>
             </article>
 
-            <article class="stat_card">
+            <article class="card stat_card">
                 <i data-lucide="wallet" class="icon_card"></i>
                 <h3>Inventory value</h3>
                 <p id="inventory_value_card">$0.00</p>
@@ -155,7 +159,7 @@
 
         <!-- RECENT PRODUCTS -->
 
-        <section class="recent_products">
+        <section class="card recent_products">
 
             <header class="table_header">
                 <h2 id="recent_products_title">Recent products</h2>

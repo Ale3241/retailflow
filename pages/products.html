@@ -7,7 +7,7 @@
 
     <link rel="stylesheet" href="../css/app.css">
     <link rel="stylesheet" href="../css/components.css">
-    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/products.css">
 
     <title>Products | RetailFlow</title>
 </head>
@@ -28,7 +28,7 @@
         </button>
 
         <img
-            src="assets/logos/logo-retail-flow.png"
+            src="../assets/logos/logo-retail-flow.png"
             alt="RetailFlow"
             class="mobile_logo"
         >
@@ -38,142 +38,60 @@
     <!-- SIDEBAR -->
 
     <div id="sidebar_container"></div>
-    <!--
-
-    <aside id="sidebar" class="sidebar">
-
-        <span class="app_logo">
-            <img
-                src="assets/logos/logo-retail-flow.png"
-                alt="RetailFlow"
-                class="logo_retailflow"
-            >
-        </span>
-
-        <nav aria-label="Main navigation">
-            <ul>
-                <li>
-                    <img
-                        src="assets/logos/icon-retail-flow.png"
-                        alt="RetailFlow"
-                        class="tablet_logo"
-                    >
-                </li>
-
-                <li class="side_options selected_page">
-                    <a
-                        href="index.html"
-                        aria-label="Dashboard"
-                        aria-current="page"
-                    >
-                        <i data-lucide="layout-dashboard"></i>
-                        <span class="nav_label">Dashboard</span>
-                    </a>
-                </li>
-
-                <li class="side_options">
-                    <a href="pages/products.html" aria-label="Products">
-                        <i data-lucide="package"></i>
-                        <span class="nav_label">Products</span>
-                    </a>
-                </li>
-
-                <li class="side_options">
-                    <a href="pages/inventory.html" aria-label="Inventory">
-                        <i data-lucide="boxes"></i>
-                        <span class="nav_label">Inventory</span>
-                    </a>
-                </li>
-
-                <li class="side_options">
-                    <a href="pages/categories.html" aria-label="Categories">
-                        <i data-lucide="tags"></i>
-                        <span class="nav_label">Categories</span>
-                    </a>
-                </li>
-
-                <li class="side_options">
-                    <a href="pages/profile.html" aria-label="Profile">
-                        <i data-lucide="user"></i>
-                        <span class="nav_label">Profile</span>
-                    </a>
-                </li>
-
-                <li class="side_options">
-                    <a href="pages/reports.html" aria-label="Reports">
-                        <i data-lucide="bar-chart-3"></i>
-                        <span class="nav_label">Reports</span>
-                    </a>
-                </li>
-                <li class="side_options">
-                    <a href="pages/settings.html" aria-label="Settings">
-                        <i data-lucide="settings"></i>
-                        <span class="nav_label">Settings</span>
-                    </a>
-                </li>
-            </ul>
-        </nav>
-
-    </aside> 
-
--->
-
+    
 
     <!-- MAIN CONTENT -->
 
     <main class="main-content">
 
-        <h1>Porducts</h1>
-        <h2>Overview of your business performance</h2>
+        <header class="page_header">
+            <div class="page_heading">
+                <h1 id="products_title">Products</h1>
+                <p>Manage and organize your products</p>
+            </div>
+
+            <button type="button" id="add_product_button" class="primary_button">
+                <i data-lucide="plus" aria-hidden="true"></i>
+                Add Product
+            </button>
+        </header>
 
 
-        <!-- DASHBOARD STATISTICS -->
+        <!-- PRODUCTS TABLE -->
 
-        <section class="stats-container" aria-label="Inventory statistics">
-
-            <article class="stat_card">
-                <i data-lucide="package" class="icon_card"></i>
-                <h3>Total products</h3>
-                <p id="total_products_card">0</p>
-            </article>
-
-            <article class="stat_card">
-                <i data-lucide="tags" class="icon_card"></i>
-                <h3>Total categories</h3>
-                <p id="total_categories_card">0</p>
-            </article>
-
-            <article class="stat_card">
-                <i data-lucide="alert-triangle" class="icon_card"></i>
-                <h3>Low-stock products</h3>
-                <p id="low_stock_card">0</p>
-            </article>
-
-            <article class="stat_card">
-                <i data-lucide="wallet" class="icon_card"></i>
-                <h3>Inventory value</h3>
-                <p id="inventory_value_card">$0.00</p>
-            </article>
-
-        </section>
-
-
-        <!-- RECENT PRODUCTS -->
-
-        <section class="recent_products">
+        <section class="card products_table">
 
             <header class="table_header">
-                <h2 id="recent_products_title">Recent products</h2>
 
-                <a href="pages/products.html" class="view_all">
-                    View all
-                </a>
+                <div class="search_container">
+                    <i data-lucide="search" aria-hidden="true"></i>
+
+                    <input
+                        type="search"
+                        id="search_product"
+                        placeholder="Search products..."
+                        aria-label="Search products"
+                    >
+                </div>
+                
+                <select id="category_selector" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <!-- Other Categories -->
+                </select>
+
+                <select id="status_selector" aria-label="Filter by status">
+                    <option value="all">All Statuses</option>
+                    <option value="in_stock">In stock</option>
+                    <option value="low_stock">Low stock</option>
+                    <option value="out_of_stock">Out of stock</option>
+                </select>
+
             </header>
 
             <div
                 class="table-wrapper"
                 role="region"
-                aria-labelledby="recent_products_title"
+                aria-labelledby="products_title"
                 tabindex="0"
             >
                 <table>
@@ -184,14 +102,25 @@
                             <th scope="col">Price</th>
                             <th scope="col">Stock</th>
                             <th scope="col">Status</th>
+                            <th scope="col">Actions</th>
                         </tr>
                     </thead>
 
-                    <tbody id="recent_products_body">
-                        <!-- Recent products -->
+                    <tbody id="products_body">
+                        <!-- Products -->
                     </tbody>
                 </table>
             </div>
+
+            <footer class="pagination-footer">
+                <p id="product-count" class="pagination-info" aria-live="polite">Showing 0 products</p>
+
+                <nav class="pagination-controls" aria-label="Pagination">
+                    <button type="button" id="prev-page" class="pagination-btn">Previous</button>
+                    <div id="page-numbers" class="page-numbers"></div>
+                    <button type="button" id="next-page" class="pagination-btn">Next</button>
+                </nav>
+            </footer>
 
         </section>
 
@@ -210,7 +139,7 @@
     <!-- APPLICATION SCRIPTS -->
 
     <script type="module" src="../js/app.js"></script>
-    <script type="module" src="../js/dashboard/dashboard.js"></script>
+    <script type="module" src="../js/products/products.js"></script>
 
 </body>
 </html>

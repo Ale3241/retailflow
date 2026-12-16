@@ -1,3 +1,21 @@
+/* TABLE HEADER */
+
+.table_header {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.table_header h2 {
+    margin: 0;
+    font-size: clamp(18px, 2vw, 24px);
+}
+
+
+/* TABLE */
+
 .table-wrapper {
     width: 100%;
     max-width: 100%;
@@ -35,9 +53,14 @@ tbody > tr:hover {
     background-color: rgba(0, 0, 0, 0.1);
 }
 
+
 /* MOBILE */
 
 @media (max-width: 768px) {
+
+    .table_header {
+        padding: 8px 0;
+    }
 
     th,
     td {
