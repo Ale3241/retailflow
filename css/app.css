@@ -3,7 +3,9 @@
     --background-color: #F2EFE6;
     --sidebar-color: #020202;
     --text-color: #262626;
+    --text-light-color: #ecdda2;
     --mobile-header-height: 65px;
+    --primary-btn-height: 40px;
 }
 
 *,
@@ -31,6 +33,17 @@ body {
     min-width: 0;
 }
 
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
 
 /* TABLET */
 
@@ -53,6 +66,7 @@ body {
     }
 
     .main-content {
-        min-height: calc(100dvh - 65px);
+        min-height: calc(100dvh - var(--mobile-header-height));
+        margin-top: var(--mobile-header-height);
     }
 }

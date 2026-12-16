@@ -1,0 +1,13 @@
+/* PRODUCT STATUS */
+
+.in_stock {
+    color: #0d9900;
+}
+
+.low_stock {
+    color: #d28c00;
+}
+
+.out_of_stock {
+    color: #ff3030;
+}
