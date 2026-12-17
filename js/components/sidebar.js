@@ -39,7 +39,7 @@ const navigationItems = [
     },
     {
         name: "Settings",
-        icon: "side_options",
+        icon: "settings",
         href: "pages/settings.html",
         page: "settings"
     }
@@ -89,8 +89,8 @@ function generateNavigationItems(activePage){
         optionLabel.classList.add("nav_label");
         optionLabel.textContent = item.name;
 
-        navOption.append(linkPage);
         linkPage.append(icon, optionLabel);
+        navOption.append(linkPage);
 
         return navOption;
 
@@ -109,8 +109,7 @@ function createLogo(path, className) {
 }
 
 
-
-export function renderSidebar(activePage){
+export function renderSidebar(){
 
     const container = document.getElementById("sidebar_container");
 
@@ -123,5 +122,36 @@ export function renderSidebar(activePage){
     sidebar.classList.add("sidebar");
 
     // Continue here
+
+    // Logo
+    const logo = document.createElement("span");
+    logo.classList.add("app_logo");
+    logo.append(
+        createLogo("assets/logos/logo-retail-flow.png", "logo_retailflow")
+    );
+
+    //Nav
+
+    const nav = document.createElement("nav");
+    nav.setAttribute("aria-label", "Main navigation");
+
+    const ul = document.createElement("ul");
+
+    //Tablet logo
+
+    const tabletLogo = document.createElement("li");
+    tabletLogo.append(
+        createLogo("assets/logos/icon-retail-flow.png", "tablet_logo")
+    );
+
+    // Others sidebar elements
+
+    const elements = generateNavigationItems(activePage);
+
+    ul.append(tabletLogo, ...elements);
+    nav.append(ul);
+    sidebar.append(logo, nav);
+
+    container.replaceChildren(sidebar);
 
 }

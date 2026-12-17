@@ -1,5 +1,5 @@
 import { renderSidebar } from "./components/sidebar.js";
-renderSidebar("dashboard");
+
 
 /* Sidebar */
 function initializeSidebar() {
@@ -14,5 +14,9 @@ function initializeSidebar() {
         menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 }
+
+renderSidebar();
+
+lucide.createIcons();
 
 initializeSidebar();
